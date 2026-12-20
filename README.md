@@ -7,7 +7,7 @@
 
 A mobile-friendly e-commerce website for an agricultural supplies business. Farmers can browse seeds, fertilizer, crop protection, tools, irrigation and animal care products, see clear prices with bulk rates, place an order, pay online or by cash on delivery, order through WhatsApp, and track delivery. The shop owner manages products, stock and orders from a seller admin area.
 
-**Live demo:** [View the live site](https://muse.ai/s/agrimart-farm-supplies-store-dxc6xyxflxwmxx4z/CrohM9n0GFEbQZ8S-T5ohZyBAACeTUQnhUpHkIlS_lY)
+**Live demo:** [View the live site](https://muse.ai/s/agrimart-farm-supplies-store-dxc6xyxflxwmxx4z/CrohM9n0GFEbQZ8S-T5ohZyBAACeTUQnhUpHkIlS_lY) | **Live Site:** [View on GitHub Pages](https://kinzaliaqat80.github.io/agrimart-farm-supplies-store/)
 
 > AgriMart is sample portfolio content built from a real client requirement: a professional, mobile-friendly agricultural e-commerce website with online ordering and payments, WhatsApp integration and an easy product management system. Product names, prices, reviews and orders are demo data. Checkout and WhatsApp use demo numbers, so no real payment is taken and no real message is sent. Cart, orders and admin changes live in the browser session and reset on reload, because this demo has no database or backend.
 
@@ -118,3 +118,4 @@ The store is intentionally one self-contained file (about 8.2 MB, mostly embedde
 **Kinza L.** — WordPress Developer specialising in Elementor, WooCommerce and SEO. Top Rated on Upwork with 100% Job Success.
 
 Services: WordPress and WooCommerce websites, Elementor design, landing pages, website migration, speed work and bug fixes.
+ · **Live 
